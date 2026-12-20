@@ -1,0 +1,22 @@
+{
+    "name": "Kukki's Kitchen Installer",
+    "id": "dev.terrorized.KitchenListing",
+    "url": "https://iterrorized.github.io/Kukkis-Kitchen-Installer/index.json",
+    "author": {
+        "email": "xterrorized@outlook.com",
+        "name": "Cringy & Terrorized",
+        "url": "https://terrorized.dev"
+    },
+    "description": "Kukki's cookie baking kitchen for your avatar. Hold to place it, then mix, scoop, bake and eat.",
+    "infoLink": {
+        "url": "https://terrorized.dev",
+        "text": "Website"
+    },
+    "bannerUrl": "banner.png",
+    "githubRepos": [
+        "iTerrorized/dev.terrorized.drm",
+        "iTerrorized/dev.terrorized.kukkiskitchen"
+    ],
+    "packages": [],
+    "lastUpdated": "2026-12-20"
+}
